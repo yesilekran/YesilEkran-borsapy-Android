@@ -1,0 +1,23 @@
+# YeşilEkran-borsapy (Android / Chaquopy 16, Python 3.11) — borsapy ve gerekli bağımlılıkları.
+# build.gradle'da pip "--no-deps" ile çalışır: tüm bağımlılık zinciri burada tek tek yazılıdır.
+# Native paketler (numpy, pandas, lxml) Chaquopy'nin kendi paket deposundan gelir.
+borsapy==0.11.0
+pandas
+numpy
+python-dateutil
+pytz
+tzdata
+six
+httpx>=0.27
+httpcore
+h11
+anyio
+idna
+sniffio
+certifi
+typing-extensions
+beautifulsoup4>=4.12
+soupsieve
+lxml
+urllib3>=2.0
+websocket-client>=1.9
