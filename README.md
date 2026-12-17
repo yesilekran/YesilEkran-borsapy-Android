@@ -1,3 +1,4 @@
+
 # YeşilEkran-borsapy — Android APK (bilgisayar gerektirmez)
 
 Veri çekme kaynağı: borsapy (https://github.com/saidsurucu/borsapy)
@@ -10,6 +11,7 @@ borsapy yalnızca kişisel kullanım ve eğitim amaçlıdır; ticari yazılım �
 
 borsapy is for personal and educational use only; it cannot be used for commercial software products, services or any commercial purposes. The data belongs to Borsa Istanbul, TradingView and the relevant data vendors.
 
+<img width="2400" height="3240" alt="Android" src="https://github.com/user-attachments/assets/7dbd2215-b17b-4eae-b68c-64c760edb4ed" />
 
 Uygulamanın tamamı APK'nın içinde çalışır: arayüz, Pine Script ortamı ve borsapy veri köprüsü.
 Veri kaynağı [borsapy](https://github.com/saidsurucu/borsapy) (TradingView) olduğu için **giriş gerekmez**.
