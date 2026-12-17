@@ -2,6 +2,15 @@
 
 Veri çekme kaynağı: borsapy (https://github.com/saidsurucu/borsapy)
 
+Veri bağlantısı için bu github projesinden yararlanılmıştır, proje tarafıma ait değildir: https://github.com/saidsurucu/borsapy
+
+Sorumluluk Reddi / Disclaimer
+
+borsapy yalnızca kişisel kullanım ve eğitim amaçlıdır; ticari yazılım ürünleri, ticari hizmetler veya herhangi bir ticari amaçla kullanılamaz (ticari kullanım için Borsa İstanbul'dan lisans alınmalıdır). YeşilEkran-borsapy'nin borsapy ile kullanımı da aynı koşullara tabidir. Erişilen veriler Borsa İstanbul, TradingView ve ilgili veri sağlayıcılarına aittir; resmi bir API değildir.
+
+borsapy is for personal and educational use only; it cannot be used for commercial software products, services or any commercial purposes. The data belongs to Borsa Istanbul, TradingView and the relevant data vendors.
+
+
 Uygulamanın tamamı APK'nın içinde çalışır: arayüz, Pine Script ortamı ve borsapy veri köprüsü.
 Veri kaynağı [borsapy](https://github.com/saidsurucu/borsapy) (TradingView) olduğu için **giriş gerekmez**.
 Python kodu (`pinechart_server.py`, `borsapy_bridge.py`) [Chaquopy](https://chaquo.com/chaquopy/) ile telefonda çalışır.
