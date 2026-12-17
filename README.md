@@ -1,5 +1,7 @@
 # YeşilEkran-borsapy — Android APK (bilgisayar gerektirmez)
 
+Veri çekme kaynağı: borsapy (https://github.com/saidsurucu/borsapy)
+
 Uygulamanın tamamı APK'nın içinde çalışır: arayüz, Pine Script ortamı ve borsapy veri köprüsü.
 Veri kaynağı [borsapy](https://github.com/saidsurucu/borsapy) (TradingView) olduğu için **giriş gerekmez**.
 Python kodu (`pinechart_server.py`, `borsapy_bridge.py`) [Chaquopy](https://chaquo.com/chaquopy/) ile telefonda çalışır.
